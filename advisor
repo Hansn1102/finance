@@ -1,0 +1,3 @@
+#!/bin/sh
+# 대시보드는 launchd가 백그라운드에서 상시 실행 중. 이 명령은 브라우저만 연다.
+open "http://localhost:${FIN_ADVISOR_PORT:-7777}"
